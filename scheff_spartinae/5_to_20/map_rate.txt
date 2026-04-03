@@ -1,3 +1,4 @@
+run_accession	map_rate
 ERR1711862	0.2416%
 ERR1711885	0.2980%
 ERR1711930	0.3864%
